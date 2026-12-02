@@ -1,0 +1,14 @@
+# Skin & Care AS
+
+- Bransje: Skjønnhetspleie
+- Sted: Oslo
+- E-post: post@skin-care.no
+- Telefon: 400 78 889
+
+## Tjenester
+
+- Skjønnhetspleie: Skjønnhetspleie hos oss i Oslo. Spør oss gjerne om hvilke behandlinger vi tilbyr.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
